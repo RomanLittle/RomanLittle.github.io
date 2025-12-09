@@ -244,6 +244,8 @@ document.addEventListener("DOMContentLoaded", function() {
                 document.querySelector("#Tax").innerHTML ="tax"
                 document.querySelector("#Total").innerHTML = "total"
                 cartItems.innerHTML =0;
+                document.querySelector("cartNum").innerHTML = "0";
+
 
             })
 
@@ -255,6 +257,14 @@ document.addEventListener("DOMContentLoaded", function() {
                 product.style.display = "none";
                 about.style.display = "none";
                 home.style.display = "none"
+                userCart.style.display = "none";
+        })
+
+        document.querySelector("#LogoDiv").addEventListener("click", e=> {
+            browse.style.display = "none";
+                product.style.display = "none";
+                about.style.display = "none";
+                home.style.display = ""
                 userCart.style.display = "none";
         })
         

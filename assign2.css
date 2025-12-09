@@ -19,6 +19,16 @@
     place-items: center;
 
 }
+#backgroundMainImage{
+    display:flex;
+    background-color: grey;
+    height:100%;
+    width:100%;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    
+}
 header{
     display:grid;
     grid-template-columns: 1fr 1fr 1fr;
@@ -38,7 +48,7 @@ header{
 #department{
     display:grid;
     grid-template-columns: 1fr;
-    
+    background-color: lightgray;
     
 }
 #gender{
@@ -76,6 +86,7 @@ header{
 
 
 #currResults{
+    
     display:grid;
     grid-template-rows: 1fr;
     grid-template-columns: 1fr 1fr 1fr 1fr;
