@@ -383,7 +383,7 @@ function getSortedItems(itemList, where, arrayOfSort, itemCart){
     console.log(arrayOfItems)
     where.innerHTML = ""
     arrayOfItems.forEach( e => {
-        addMainProductCard(e, where, itemCart)
+        addMainProductCard(e, where, itemCart, arrayOfItems)
     })
     /*
     arrayOfItems.forEach(item => {
@@ -411,7 +411,7 @@ function getSortedItems(itemList, where, arrayOfSort, itemCart){
     
     
 }
-function addMainProductCard(item, where, itemCart){
+function addMainProductCard(item, where, itemCart, arrayOfItems){
     const template = document.querySelector('#productCardMain')
     const copy = template.content.cloneNode(true)
     copy.querySelector("#title").innerHTML = item.name
@@ -489,6 +489,7 @@ function addMainProductCard(item, where, itemCart){
         productMaterial.innerHTML = item.material
 
         let sizeBox = document.querySelector("#itemSizes")
+        sizeBox.innerHTML = ""
         item.sizes.forEach(e => {
             //console.log("test")
             individualSize = document.createElement("div")
@@ -501,6 +502,7 @@ function addMainProductCard(item, where, itemCart){
         })
 
         let colourBox = document.querySelector("#itemColour")
+        colourBox.innerHTML = ""
         item.color.forEach(e=> {
             console.log("test");
             let individualColour = document.createElement("div")
@@ -537,6 +539,20 @@ function addMainProductCard(item, where, itemCart){
             
 
         })
+
+        let relatedItems = document.querySelector("#relatedProductsBox")
+        relatedItems.innerHTML = ""
+        let countOfRelatedItems =0
+        arrayOfItems.forEach(i=> {
+            if(item.category == i.category&&countOfRelatedItems < 4){
+                checkOutItemDiv = document.createElement("div")
+                addMainProductCard(i, checkOutItemDiv, itemCart, arrayOfItems)
+                relatedItems.appendChild(checkOutItemDiv);
+                countOfRelatedItems+=1;
+            }
+        })
+
+
 
     })
     where.appendChild(copy)
