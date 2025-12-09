@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8"/> 
+    <script src = "assign2.js" ></script>
+    <link rel = "stylesheet" href = "assign2.css" >
+    <title>Assignment 2</title>  
+</head>
+<main>
+    <header>
+        <div id = "LogoDiv">
+            <h3 id = "logo">
+                Logo
+            </h3>
+        </div>
+        <div id = "nav">
+            <span id = "Home"> Home</span>
+            <span id = line>|</span>
+            <span id = "Browse">Browse</span>
+            <span id = line>|</span>
+            <span id = "About">About</span>
+        </div>
+        <div id = "cartDiv">
+            <span id = "cartText">Cart </span>
+            <span id = "cartNum">0</span>
+        </div>
+    </header>
+
+
+    <article id = "home">
+        <div id = "backgroundMainImage"></div>
+        <div id = "homeInformation">
+            <h3 id = "title"> Online Generic Clothing Store</h3>
+            <span id = "homeDescription"> A singe page online webstore to buy all your clothing needs   </span>
+            <button id = "shopNow"> Shop Now</button>
+        </div>
+    </article>
+    <article id = "browse">
+        <div id = "department">
+            <h3>Department</h3>
+            
+            <div id = "gender">
+                <span id = "genderDropdown" >Gender V</span>
+                
+            </div>
+            <div id = "catagory">
+                <span id = "catagoryDropdown" >Catagory V</span>
+                
+            </div>
+            <div id = "size">
+                <span id = "sizeDropdown" >Size V</span>
+                
+            </div>
+            <div id = "colour">
+                <span id = "colourDropdown" >Colour V</span>
+                
+            </div>
+        </div>
+        <div id = "resultsDisplay">
+            
+            <div id = "results">
+                <h3 id = "resultsTag">Results <button id = "clear">Clear</button></h3>
+            </div>
+            <div id = "currResults">
+
+            </div>
+            <div id = "itemsToDisplay">
+
+            </div>
+        </div>
+    </article>
+    <article id = "singleProduct">
+       <div id = "breadcrums">
+            <span id = "breadcrimsText">Home > gender > catagory name > item</span>
+        </div>
+        <div id = "photobox">
+            
+        </div>
+        <div id = "productDetails">
+            <h2 id = "productTitle">Product Title</h2>
+            <h3 id = "productPrice">Product Price</h3>
+            <p id = "productDescription">Product Description</p>
+            <p id = "productMaterial">Material</p>
+            <p id = "quantity">Quantity <input type="text" id="userQuantity" name="userQuantity" placeholder="1"> </p>
+            <div id = "itemSizes"></div>
+            <div id = "itemColour"></div>
+            <button id = "addIndividualToCart">+ Add To Cart</button>
+        </div>
+
+        <div id = "relatedProducts">
+            insert related products using a loop here
+        </div>
+    </article>
+    <article id = "userCart">
+        <h2>Shopping Cart</h2>
+        <div id = productTableDiv>
+            <table id = "prodTable">
+                <tr>
+                    <th>
+                        Items
+                    </th>
+                    <th>
+                        Color
+                    </th>
+                    <th>
+                        Size
+                    </th>
+                    <th>
+                        Quantity
+                    </th>
+                    <th>
+                        Subtotal
+                    </th>
+                </tr>
+            </table>
+        </div>
+        <div id = "summary">
+            
+            <div id = "shippingBox">
+                <h3>
+                Shipping
+                </h3>
+                <select name = "shipType" id = "shipType">
+                    <option value = "Standard">Standard</option> 
+                    <option value = "Express">Express</option>
+                    <option value = "Priority">Priority</option>
+                </select>
+
+                <select name = "shipDest" id = "shipDest">
+                    <option value = "Canada">Canada</option> 
+                    <option value = "United States">United States</option>
+                    <option value = "International">International</option>
+                </select>
+            </div>
+            
+            <div id = "summaryBox">
+                <h3>
+                Summary
+                </h3>
+                <span id = "Merchandise" value = "Merchandise"> Merchandise</span>
+                <span id = "Shipping" value = "Shipping"> Shipping</span>
+                <span id = "Tax" value = "Tax"> Tax</span>
+                <span id = "Total" value = "Total"> Total</span>
+
+                <button id = "Checkout">Checkout</button>
+            </div>
+            
+        </div>
+
+    </article>
+    <dialog id = "about">
+      <div class = "grid-container">
+            <div id = "middle-box-about">
+            <div id = "text1">
+                Assignment: 2
+                <br>
+                <br>
+                This assignment's purpose is to demonstrate my ability to use HTML, CSS, and Javascript to create a single page website. 
+                No AI was used in this assignment, again sad that I need to say this
+            </div>
+            <div id = "text2">
+                <br>
+                Group Members: Roman Little
+                <br>
+                I am a 3rd year BCIS student at Mount Royal University. 
+                In addition to university, I am a member of the Suzirya Ukrainian Dance Society
+            </div>
+            <div id = "text3">
+                <br>
+                Github Link: <a href = "https://github.com/RomanLittle/COMP-3512-Assignment-1-Roman-Little.git"> https://github.com/RomanLittle/COMP-3512-Assignment-1-Roman-Little.git </a>
+            </div>
+            </div>
+            <button id = "closeAbout">close</button>
+        </div>
+
+    </dialog>
+</main>
+
+
+
+
+<template id = "productCardMain">
+    <div id = "box">
+        <div id = "productSmallImage"> Placeholder</div>
+        
+        <div id = "productNotImage">
+            <p id = "title">
+                Test
+            </p>
+            <button id = "addToCart">+</button>
+            <p id = "price">
+                $price
+            </p>
+            
+        </div>
+        
+    </div>
+</template>
+<template id = "checkboxItem">
+    
+    
+        <input type = "checkbox" id = "checkItemRequirement" name = "toBeFilled" value = "Clicked"> <span id = "checkboxText">text</span>
+        
+</template>
+</html>
